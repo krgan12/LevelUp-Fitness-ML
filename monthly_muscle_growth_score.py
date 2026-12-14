@@ -899,7 +899,6 @@ def get_analytics():
                 f"Total Sets: "
                 f"{row['total_sets']}"
             )
-
             print(
                 f"Average Reps: "
                 f"{row['average_reps']:.1f}"
